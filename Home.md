@@ -2,7 +2,7 @@
 
 **TITAN** is a premium, autonomous AI agent framework built in TypeScript. It connects to 34 LLM providers, supports 15 messaging channels, and ships with ~149 built-in tools across 91 skills — all with zero native dependencies.
 
-**Current Version:** `2026.10.22`
+**Current Version:** `2026.10.27`
 
 ---
 
@@ -15,6 +15,7 @@
 | [[Skills Reference]] | All ~149 built-in tools and how to use them |
 | [[Channels]] | Discord, Telegram, Slack, WhatsApp, Matrix, Signal, Teams, Google Chat, IRC, Mattermost, Lark/Feishu, Email IMAP, LINE, Zulip |
 | [[Configuration]] | titan.json schema, environment variables, model aliases, autopilot, training |
+| [[System Prompt]] | How TITAN instructs AI models — ReAct loop, tool enforcement, sub-agent prompts |
 | [[Dashboard]] | Mission Control v2 React SPA guide |
 | [[CLI Commands]] | All CLI commands including create-skill, mcp-server, teams |
 | [[Security]] | Encrypted vault, prompt injection shield, sandbox modes, audit logging |

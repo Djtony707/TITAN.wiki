@@ -6,6 +6,7 @@
 - [[Skills Reference]]
 - [[Channels]]
 - [[Configuration]]
+- [[System Prompt]]
 - [[Dashboard]]
 - [[CLI Commands]]
 - [[Security]]
