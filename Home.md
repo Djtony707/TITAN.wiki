@@ -2,7 +2,7 @@
 
 **TITAN** is a premium, autonomous AI agent framework built in TypeScript. It connects to 34 LLM providers, supports 15 messaging channels, and ships with ~149 built-in tools across 91 skills — all with zero native dependencies.
 
-**Current Version:** `2026.10.27`
+**Current Version:** `2026.10.28`
 
 ---
 
