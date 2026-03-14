@@ -1,96 +1,75 @@
-Welcome to the official wiki for TITAN — The Intelligent Task Automation Network.
+Welcome to the official wiki for **TITAN** — The Intelligent Task Automation Network.
 
 TITAN is a local-first autonomous AI agent framework designed to help you build, automate, and run AI systems on your own hardware — with full control and zero lock-in.
 
+**Version:** 2026.10.22 | **34 Providers** | **15 Channels** | **~149 Tools** | **3,839 Tests**
+
 This wiki is the central knowledge base for setup guides, architecture explanations, workflows, and advanced configuration.
 
-⚡ What is TITAN?
+---
+
+## What is TITAN?
 
 TITAN is built for builders who want more than a chatbot.
 
-Core ideas:
+**Core capabilities:**
 
-Local-first AI (Ollama and local models supported)
+- **34 LLM Providers** — 4 native (Anthropic, OpenAI, Google, Ollama) + 30 OpenAI-compatible, with fallback chains and self-heal
+- **15 Messaging Channels** — Discord, Telegram, Slack, WhatsApp, Matrix, Signal, MS Teams, Google Chat, WebChat, IRC, Mattermost, Lark/Feishu, Email IMAP, LINE, Zulip
+- **~149 Built-in Tools** — Shell, browser automation, CAPTCHA solving, GitHub, email, voice, training, self-improvement, and more
+- **Mission Control v2** — React 19 SPA with 17 admin panels
+- **LiveKit WebRTC Voice** — Real-time voice with Orpheus TTS
+- **MCP Server Mode** — Expose tools to other agents via JSON-RPC 2.0
+- **Sub-Agent Orchestration** — Multi-agent with goals, self-initiative, autopilot
+- **Self-Improvement** — LLM-as-judge eval, autoresearch, local model fine-tuning
+- **Security-First** — Encrypted vault, prompt injection shield, sandbox, audit logging, RBAC
+- **Mesh Networking** — mDNS + WebSocket, HMAC auth, cross-node routing
+- **Graph Memory** — Entity extraction, RAG/vector search, continuous learning
+- **Zero Native Dependencies** — Pure ESM TypeScript, Node.js 20+
 
-Multi-agent architecture
+---
 
-Autonomous task execution
+## Quick Navigation
 
-Mission Control dashboard
+### Getting Started
+- [[Getting Started|Installation]] (npm, one-line installer, cloud deploy)
+- [[Getting Started|Onboarding wizard]]
+- [[Getting Started|Running your first agent]]
+- [[Dashboard|Mission Control v2 overview]]
 
-Custom skills and automation workflows
+### Core Concepts
+- [[Architecture|Agents & autonomy modes]]
+- [[Skills Reference|Skills system (~149 tools)]]
+- [[Architecture|Memory systems (graph, RAG, learning)]]
+- [[Configuration|Model routing & fallback chains]]
+- [[Configuration|Autopilot configuration]]
 
-Security-first design (shield, sandboxing, pairing)
+### Advanced Features
+- [[Security|Encrypted vault & audit logging]]
+- [[Architecture|MCP Server mode]]
+- [[Architecture|Mesh networking]]
+- [[Skills Reference|Browser automation & CAPTCHA solving]]
+- [[Skills Reference|Training & self-improvement]]
+- [[CLI Commands|Skill scaffolding CLI]]
+- [[Security|Team Mode with RBAC]]
 
-Continuous learning + long-term memory
+### Development
+- [[Architecture|Architecture overview]]
+- [[CLI Commands|CLI reference]]
+- [[Getting Started|Testing & build commands]]
+- [[Roadmap|Release history (Phases 1–22)]]
 
-TITAN is designed to be powerful without requiring complex system dependencies.
+---
 
-🧭 Quick Navigation
-Getting Started
+## Project Info
 
-Installation
+- **Author:** Tony Elliott ([Djtony707](https://github.com/Djtony707))
+- **License:** MIT
+- **npm:** [`titan-agent`](https://www.npmjs.com/package/titan-agent)
+- **GitHub:** [Djtony707/TITAN](https://github.com/Djtony707/TITAN)
 
-Onboarding
+---
 
-Running your first agent
+TITAN is evolving rapidly. This is an experimental framework pushing toward truly autonomous local AI. Community feedback and experimentation help shape TITAN into something better with every release.
 
-Mission Control overview
-
-Core Concepts
-
-Agents & autonomy modes
-
-Skills system
-
-Memory systems
-
-Task planner
-
-Model routing & providers
-
-Advanced Features
-
-Mesh networking
-
-Multi-agent setups
-
-Custom skills (YAML / JS)
-
-Recipes & workflows
-
-Security & prompt injection protection
-
-Development
-
-Architecture overview
-
-Contributing guide
-
-Testing & build commands
-
-⚠️ Experimental Project Notice
-
-TITAN is evolving rapidly.
-
-This is an experimental framework pushing toward truly autonomous local AI. Things will change, and some features may break as new capabilities are added.
-
-That’s part of building in public.
-
-Community feedback and experimentation help shape TITAN into something better with every release.
-
-👥 Community
-
-Use the GitHub Discussions tab to:
-
-Ask questions
-
-Share setups
-
-Show custom workflows
-
-Suggest improvements
-
-If you’re here early — you’re helping define what TITAN becomes.
-
-Let’s build the future of local AI together 🚀
+Use the [GitHub Discussions](https://github.com/Djtony707/TITAN/discussions) tab to ask questions, share setups, show custom workflows, and suggest improvements.
