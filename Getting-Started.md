@@ -111,7 +111,7 @@ Checks Node.js version, provider connectivity, optional dependencies, channel st
 ```bash
 npm run dev          # Run from source with hot reload
 npm run dev:debug    # Debug mode with verbose logging
-npm run test         # Run 3,839 tests across 123 files (vitest)
+npm run test         # Run 4,655 tests across 154 files (vitest)
 npm run typecheck    # TypeScript strict type check
 ```
 

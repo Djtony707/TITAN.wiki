@@ -44,20 +44,29 @@ Team Mode with RBAC (owner/admin/operator/viewer), encrypted secrets vault (AES-
 ### Phase 21 — Autopilot & Goals (v2026.10.18)
 Cron-based autopilot (goals/checklist/self-improve modes), goal management with tracking, self-initiative, sub-agent orchestration. Claude Code agent teams (27 agents, hierarchical org).
 
-### Phase 22 — Polish & Scale (v2026.10.22, Current)
-Skill scaffolding CLI (JS/TS/YAML templates), one-line installer, cloud deploy support (Railway, Render, Replit), graph memory with entity extraction, income automation skills, X/Twitter integration. 3,839 tests across 123 files, ~149 tools across 91 skills.
+### Phase 22 — Polish & Scale (v2026.10.22)
+Skill scaffolding CLI (JS/TS/YAML templates), one-line installer, cloud deploy support (Railway, Render, Replit), graph memory with entity extraction, income automation skills, X/Twitter integration. ~149 tools across 91 skills.
+
+### v1.0.0 — Semantic Versioning Migration
+Migrated from date-based versioning (2026.10.XX) to proper semantic versioning. Established 5-file version bump protocol (package.json, constants.ts, core.test.ts, mission-control.test.ts, CHANGELOG.md). Command Post governance with budget enforcement, ancestry validation, stale agent detection. 135+ Playwright E2E tests added.
+
+### v1.1.0 — Command Post & Type Safety
+Command Post governance hardening, type safety fixes across codebase.
+
+### v1.1.1 — CI/Test Infrastructure (Current)
+Configurable rate limiter for gateway, GPU auto-tune fix for CI, realistic coverage thresholds. 4,655 tests across 154 files.
 
 ---
 
-## Current Stats (v2026.10.22)
+## Current Stats (v1.1.1)
 
 | Metric | Value |
 |--------|-------|
-| Version | 2026.10.22 |
+| Version | 1.1.1 |
 | LLM Providers | 34 (4 native + 30 OpenAI-compatible) |
 | Channels | 15 |
 | Tools | ~149 across 91 skills |
-| Tests | 3,839 across 123 files |
+| Tests | 4,655 across 154 files |
 | Default Model | `anthropic/claude-sonnet-4-20250514` |
 
 ---

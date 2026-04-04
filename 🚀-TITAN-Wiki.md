@@ -2,7 +2,7 @@ Welcome to the official wiki for **TITAN** — The Intelligent Task Automation N
 
 TITAN is a local-first autonomous AI agent framework designed to help you build, automate, and run AI systems on your own hardware — with full control and zero lock-in.
 
-**Version:** 2026.10.22 | **34 Providers** | **15 Channels** | **~149 Tools** | **3,839 Tests**
+**Version:** 1.1.1 | **34 Providers** | **15 Channels** | **~149 Tools** | **4,655 Tests**
 
 This wiki is the central knowledge base for setup guides, architecture explanations, workflows, and advanced configuration.
 
