@@ -9,6 +9,7 @@
 - [[System Prompt]]
 - [[Dashboard]]
 - [[CLI Commands]]
+- [[Troubleshooting]]
 - [[Security]]
 - [[Contributing]]
 - [[Roadmap]]
