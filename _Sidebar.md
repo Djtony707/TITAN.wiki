@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Getting Started]]
+- [[API Reference]]
 - [[Architecture]]
 - [[Skills Reference]]
 - [[Channels]]
