@@ -1,6 +1,6 @@
 # API Reference
 
-> **TITAN v1.1.1** Gateway API — 210+ endpoints on port `48420`
+> **TITAN v1.0.0** Gateway API — 210+ endpoints on port `48420`
 >
 > **Base URL:** `http://localhost:48420`
 >
@@ -97,14 +97,14 @@ Auth modes: `none` (open access), `password`, `token`. When no token is configur
 **GET /api/health**
 
 ```json
-{ "status": "ok", "version": "1.1.1", "uptime": 3600.5, "onboarded": true }
+{ "status": "ok", "version": "1.0.0", "uptime": 3600.5, "onboarded": true }
 ```
 
 **GET /api/stats**
 
 ```json
 {
-  "version": "1.1.1",
+  "version": "1.0.0",
   "uptime": 3600.5,
   "model": "claude-sonnet-4-20250514",
   "provider": "anthropic",
@@ -419,7 +419,7 @@ P2P mesh for multi-node TITAN deployments. Requires `mesh.enabled: true` in conf
 {
   "titan": true,
   "nodeId": "uuid",
-  "version": "1.1.1",
+  "version": "1.0.0",
   "models": ["ollama/llama3.2:latest"],
   "agentCount": 2,
   "load": 0.35
@@ -1199,6 +1199,6 @@ All SSE endpoints include periodic keepalive comments (`: keepalive`) every 15 s
 
 > **Source:** [`src/gateway/server.ts`](https://github.com/Djtony707/TITAN/blob/main/src/gateway/server.ts)
 >
-> **4,655 tests** across **154 files** | **100+ skills** | **~195 tools** | **36 providers** | **15 channels**
+> **4,633 tests** across **154 files** | **100+ skills** | **~195 tools** | **36 providers** | **15 channels**
 >
 > [Back to Wiki Home](Home)
