@@ -10,4 +10,5 @@
 - [[Dashboard]]
 - [[CLI Commands]]
 - [[Security]]
+- [[Contributing]]
 - [[Roadmap]]
