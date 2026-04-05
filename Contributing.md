@@ -245,9 +245,9 @@ TITAN uses **GitHub Actions** (`.github/workflows/ci.yml`). CI runs on every pus
 
 ### Node.js Requirements
 
-- **Minimum**: Node.js 22
-- **Tested against**: Node.js 22 and 24
-- Node 18 is **not supported** (cannot build Tailwind CSS 4)
+- **Minimum**: Node.js 20 (`"engines": { "node": ">=20.0.0" }`)
+- **CI tested**: Node.js 22 and 24
+- Node 18 is **not supported**
 
 ---
 
