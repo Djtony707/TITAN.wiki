@@ -1,8 +1,9 @@
 # TITAN — The Intelligent Task Automation Network
 
-**TITAN** is a premium, autonomous AI agent framework built in TypeScript. It connects to 34 LLM providers, supports 15 messaging channels, and ships with ~149 built-in tools across 91 skills — all with zero native dependencies.
+**TITAN** is a premium, autonomous AI agent framework built in TypeScript. It connects to 36 LLM providers, supports 16+ messaging channels, and ships with 248+ built-in tools across 143 skills — all with zero native dependencies.
 
-**Current Version:** `1.1.1`
+**Current Version:** `v5.5.6` (semver since v1.0.0; the calver `2026.X.Y` series was deprecated at v1.0.0)
+**npm:** `titan-agent@5.5.6` on `@next` · `@latest` 5.4.2 (24h soak after v5.5.6 ships, then promote)
 
 ---
 
@@ -25,10 +26,10 @@
 
 ## Features at a Glance
 
-- **34 LLM Providers** — 4 native (Anthropic, OpenAI, Google, Ollama) + 30 OpenAI-compatible (Groq, Mistral, OpenRouter, Fireworks, xAI, Together, DeepSeek, Cerebras, Cohere, Perplexity, and more)
-- **15 Messaging Channels** — Discord, Telegram, Slack, WhatsApp, Matrix, Signal, MS Teams, Google Chat, WebChat, IRC, Mattermost, Lark/Feishu, Email IMAP, LINE, Zulip
-- **~149 Built-in Tools across 91 Skills** — Shell, filesystem, web search, browser automation, CAPTCHA solving, cron, webhooks, email, GitHub, vision, voice, computer use, image generation, PDF parsing, calendar, smart home, data analysis, training, self-improvement, income automation, X/Twitter, and more
-- **Mission Control v2** — React 19 SPA (Vite + Tailwind CSS 4) with 17 admin panels, live chat, real-time stats
+- **36 LLM Providers** — 4 native (Anthropic, OpenAI, Google, Ollama) + 32 OpenAI-compatible (Kimi/Moonshot, Groq, Mistral, OpenRouter, Fireworks, xAI, Together, DeepSeek, Cerebras, Cohere, Perplexity, Venice, Bedrock, LiteLLM, Azure, DeepInfra, SambaNova, MiniMax, Zhipu, Yi, and more)
+- **16 Messaging Channels** — Discord, Telegram, Slack, WhatsApp, Matrix, Signal, MS Teams, Google Chat, WebChat, IRC, Mattermost, Lark/Feishu, Email IMAP, LINE, Zulip, BlueBubbles
+- **248+ Built-in Tools across 143 Skills** — Shell, filesystem, web search/fetch/act, browser automation (Playwright + Skyvern), CAPTCHA solving, cron, webhooks, email, GitHub, vision, voice, computer use, image generation, PDF parsing, calendar, smart home, data analysis, training, self-improvement (incl. GEPA evolution), income automation, X/Twitter, Facebook autopilot, RAG, knowledge base, A2A protocol, NVIDIA cuOpt/AI-Q, MCP client/server, Soma drives, structured spawn, peer advise, and more
+- **Mission Control v2** — React 19 SPA (Vite + Tailwind CSS 4) with 47 admin panels, live chat, real-time stats, canvas widgets (110-template gallery), command-post governance dashboard
 - **LiveKit WebRTC Voice** — Real-time voice with Orpheus TTS
 - **MCP Server Mode** — Expose tools to other agents via JSON-RPC 2.0 (stdio + HTTP)
 - **Sub-Agent Orchestration** — Spawn, route, and manage multiple concurrent agents with goal management and self-initiative
@@ -57,14 +58,17 @@
 
 | Metric | Value |
 |--------|-------|
-| Version | 1.1.1 |
-| LLM Providers | 34 (4 native + 30 OpenAI-compatible) |
-| Channels | 15 |
-| Tools | ~149 across 91 skills |
-| Tests | 4,655 across 154 files (vitest) |
-| Default Model | `anthropic/claude-sonnet-4-20250514` |
+| Version | **v5.5.6** (2026-05-07) |
+| Source files | 402 in `src/` |
+| LLM Providers | 36 (4 native + 32 OpenAI-compatible) |
+| Channels | 16 |
+| Tools | 248+ across 143 skills |
+| Tests | **6,602** across 250 files (vitest), runtime ~3:25 |
+| Mission Control panels | 47 admin panels |
+| Default Model | configurable; deployed default `ollama/kimi-k2.6:cloud` (failover-ready) |
+| Sister project | TITAN Synapse — Rust inference engine on candle (Mamba SSM + xLSTM + Thalamus router + Sparse MoE), HuggingFace `synapse-3b` |
 | Gateway Port | 48420 |
-| Runtime | Node.js >= 20, pure ESM, TypeScript strict |
+| Runtime | Node.js >= 22, pure ESM, TypeScript strict |
 
 ---
 
